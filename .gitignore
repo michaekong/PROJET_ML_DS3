@@ -1,0 +1,41 @@
+# ==========================================
+# Environnement Virtuel Python
+# ==========================================
+.venv/
+venv/
+env/
+ENV/
+
+# ==========================================
+# Caches Python et Fichiers Temporaires
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# ==========================================
+# Jupyter Notebook (Fichiers de sauvegarde auto)
+# ==========================================
+.ipynb_checkpoints/
+
+# ==========================================
+# Fichiers Système et IDE (VS Code, PyCharm, Mac/Windows)
+# ==========================================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ==========================================
+# Fichiers de Données / Logs (Optionnel)
+# ==========================================
+# Décommentez si vos fichiers CSV sont très lourds (>100 Mo)
+# data/*.csv
+*.log
+
+# ==========================================
+# Variables d'Environnement / Configs confidentielles
+# ==========================================
+.env
